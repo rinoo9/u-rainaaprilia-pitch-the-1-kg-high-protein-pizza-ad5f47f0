@@ -15,9 +15,10 @@ PITCH = (
     "The dough is 250g high-protein flour folded with 150g Greek yoghurt "
     "-- soft, chewy, no kneading marathon. "
     "On top: 200g sliced chicken breast, 100g low-fat mozzarella, "
-    "a spoonful of cottage cheese, and rich tomato sauce with garlic and oregano. "
-    "Fifteen minutes in a home oven and it slices like a dream: "
-    "every slice carries the protein of a gym shake with the joy of a Friday-night pizza. "
+    "100g cottage cheese, and rich tomato sauce with garlic and oregano. "
+    "Fifteen minutes at 220°C in a home oven and it comes out golden and "
+    "bubbling, slicing like a dream: every slice carries the protein of a "
+    "gym shake with the joy of a Friday-night pizza. "
     "Bake it tonight -- your macros will thank you."
 )
 
